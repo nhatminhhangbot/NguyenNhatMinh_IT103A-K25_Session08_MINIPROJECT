@@ -1,0 +1,256 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    background-color: rgb(255, 247, 237);
+    color: rgb(146, 64, 14);
+}
+
+.header {
+    background-color: rgb(253, 230, 138);
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.header h1 {
+    color: rgb(146, 64, 14);
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.header p {
+    font-size: 18px;
+}
+
+.menu {
+    background-color: rgb(254, 215, 170);
+    text-align: center;
+    padding: 10px;
+}
+
+.menu a {
+    margin: 0 14px;
+    text-decoration: none;
+    color: rgb(120, 53, 15);
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: white;
+    background-color: rgb(194, 65, 12);
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+.hero img {
+    position: relative;
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    background-color: rgb(249, 252, 255);
+    color: rgb(63, 42, 29);
+    padding: 20px;
+    max-width: 420px;
+    border-radius: 8px;
+}
+
+.hero-text h2 {
+    font-weight: bold;
+}
+
+.doctors {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.doctors h2 {
+    color: rgb(146, 64, 14);
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.doctor-list {
+    text-align: center;
+}
+
+.doctor-card {
+    display: inline-block;
+    background-color: rgb(255, 251, 235);
+    padding: 20px;
+    margin: 0 10px;
+    width: 240px;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-card p {
+    font-size: 14px;
+}
+
+.doctor-card:hover {
+    transition: 0.3s;
+    transform: translateY(-10px) scale(1.03);
+    background-color: #fffbeb;
+}
+
+.trust {
+    text-align: center;
+}
+
+.trust h2 {
+    color: rgb(146, 64, 14);
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.trust ul {
+    list-style: none;
+    margin-bottom: 50px;
+}
+
+.trust li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.footer {
+    background-color: rgb(120, 53, 15);
+    color: rgb(255, 247, 201);
+    text-align: center;
+    padding: 20px;
+}
+
+.hero-text-left {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+    background-color: rgb(249, 252, 255);
+    color: rgb(63, 42, 29);
+    padding: 20px;
+    max-width: 420px;
+    border-radius: 8px;
+}
+
+.about {
+    text-align: center;
+    padding: 50px 13px;
+}
+
+.about h2 {
+    color: rgb(146, 64, 14);
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.about p {
+    color: rgb(63, 42, 29);
+    margin-bottom: 50px;
+}
+
+.visual {
+    text-align: center;
+}
+
+.visual h2 {
+    color: rgb(146, 64, 14);
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+.visual ul {
+    list-style: none;
+    color: rgb(63, 42, 29);
+    margin-bottom: 50px;
+}
+
+.visual li {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.value {
+    text-align: center;
+}
+
+.value h2 {
+    color: rgb(146, 64, 14);
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 80px;
+    margin-bottom: 30px;
+}
+
+.value p {
+    color: rgb(63, 42, 29);
+    margin-bottom: 50px;
+}
+
+.hero h2 {
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+
+.doctor-grid {
+    text-align: center;
+}
+
+.doctor-card {
+    display: inline-block;
+    background-color: white;
+    width: 260px;
+    padding: 20px;
+    margin-bottom: 40px;
+    text-align: center;
+    border-radius: 14px;
+    transition: 0.3s;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+.doctor-card img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 12px;
+}
+
+.doctor-card h3 {
+    color: rgb(120, 53, 15);
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.doctor-card p {
+    color: rgb(149, 64, 14);
+    font-size: 15px;
+}
+
+.doctor-card span {
+    display: block;
+    color: rgb(85, 85, 85);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+
